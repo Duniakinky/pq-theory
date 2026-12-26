@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-3912-78b5b5a9885c-d13533ba8551",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 3912,
+      "head": "78b5b5a9885c29b8422f3a52d8c0a7590d558272",
+      "wallet": "0x7938801e593FFfab846179728591fcaaAE546fc6",
+      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
+      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "T1.4: exact adaptive-strategy law of the CM26 compressed permutation oracle: fixed-point law and identity optimality",
+      "targets": "NegZeroClass.toZero SubNegZeroMonoid.toNegZeroClass SubtractionMonoid.toSubNegZeroMonoid SubtractionCommMonoid.toSubtractionMonoid AddCommGroup.toDivisionAddCommMonoid Quantum.PermDatabase Quantum.PermDatabase.instFintype DFunLike.coe",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-2167-eb9b4ea6d81c-4d389efc8189"
+      ],
+      "report": "reports/pr-3912-78b5b5a9885c-d13533ba8551.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
+      "updatedAt": "2026-12-26T21:43:54.606Z",
+      "commentId": 8089767435,
+      "githubAuthorId": 156547735,
+      "prCreatedAt": "2026-12-26T09:26:21Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-3911-6cf6a83f4939-198b65736d1e",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -202,34 +230,6 @@
       "commentId": 8089833526,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-26T09:31:53Z",
-      "needsResume": true
-    },
-    {
-      "id": "pr-3912-78b5b5a9885c-d13533ba8551",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 3912,
-      "head": "78b5b5a9885c29b8422f3a52d8c0a7590d558272",
-      "wallet": "0x7938801e593FFfab846179728591fcaaAE546fc6",
-      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
-      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "T1.4: exact adaptive-strategy law of the CM26 compressed permutation oracle: fixed-point law and identity optimality",
-      "targets": "NegZeroClass.toZero SubNegZeroMonoid.toNegZeroClass SubtractionMonoid.toSubNegZeroMonoid SubtractionCommMonoid.toSubtractionMonoid AddCommGroup.toDivisionAddCommMonoid Quantum.PermDatabase Quantum.PermDatabase.instFintype DFunLike.coe",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-2167-eb9b4ea6d81c-4d389efc8189"
-      ],
-      "report": "reports/pr-3912-78b5b5a9885c-d13533ba8551.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:25:11.833Z",
-      "commentId": 8089767435,
-      "githubAuthorId": 156547735,
-      "prCreatedAt": "2026-12-26T09:26:21Z",
       "needsResume": true
     },
     {
