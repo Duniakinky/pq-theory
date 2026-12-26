@@ -14,19 +14,25 @@
       "verification": "verified",
       "title": "T5.3: below half the distance h ≥ 2 row-span words decide joint proximity iff e+1 < 1+q+…+q^h (affine: q+…+q^h), any module code; flat CA error = line CA error",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddCommGroup.toAddCommMonoid Pi.addCommMonoid Pi.Function.module NNReal.instSemiring NNReal.instPartialOrder NNReal.instFloorSemiring Distrib.toMul",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-2688-870cb90cfb38-4fe219239948"
       ],
       "report": "reports/pr-3911-6cf6a83f4939-198b65736d1e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:40:29.959Z",
+      "updatedAt": "2026-12-26T21:40:35.694Z",
       "commentId": 8095376521,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-26T09:23:46Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:40:35.694Z"
     },
     {
       "id": "pr-3757-aebd78f32a83-5e00ff3cf127",
