@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: ArkLib prizeDimension exact-rate iff: all four prize rates exact iff 16 divides domain size (formal)",
       "targets": "ProximityGap.prizeDimension ProximityGap.prizeDenominator Dvd.dvd",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3895-d6ef108b604b-35243f10f977.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T20:35:14.571Z",
+      "updatedAt": "2026-12-26T20:35:22.705Z",
       "commentId": 8087127803,
       "githubAuthorId": 280228025,
       "prCreatedAt": "2026-12-26T06:56:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T20:35:22.705Z"
     },
     {
       "id": "pr-3891-e0307187780a-b6bb6922184c",
