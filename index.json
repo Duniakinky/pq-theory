@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: STIR unquotient distance is disagreement set plus off-S quotient disagreements, exact (formal)",
       "targets": "Function.Embedding SetLike.instMembership CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield DFunLike.coe RingHom.id Semiring.toNonAssocSemiring AddMonoidAlgebra.instAddCommMonoid Pi.addCommMonoid Semiring.toAddCommMonoid",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3899-43dfc29d91d8-350de5433af7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:02:27.998Z",
+      "updatedAt": "2026-12-26T21:02:33.707Z",
       "commentId": 8087664771,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-26T07:30:23Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:02:33.707Z"
     },
     {
       "id": "pr-3906-dc9e8b9cda21-3528c83db38c",
