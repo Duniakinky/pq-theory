@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: tensor Reed-Solomon quadratic centre x^2 - five-level spectrum, full census and extremal/second/bottom rigidity (formal)",
       "targets": "Function.Embedding Function.Embedding.refl SetLike.coe CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Pi.addCommMonoid Semiring.toAddCommMonoid Pi.Function.module Semiring.toModule Submodule.setLike ReedSolomon.code",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3928-1f561faa86ee-2967f84bf651.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52015081523",
-      "updatedAt": "2026-12-26T22:48:56.107Z",
+      "updatedAt": "2026-12-26T22:49:01.587Z",
       "commentId": 8091556303,
       "githubAuthorId": 203974084,
       "prCreatedAt": "2026-12-26T11:09:01Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T22:49:01.587Z"
     },
     {
       "id": "pr-3927-b392f25c53cf-ead32a8b7db5",
