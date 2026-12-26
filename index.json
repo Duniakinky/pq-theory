@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "T5 RS errorBound Johnson collapse: zero iff at radius, vacuous above 1 just below",
       "targets": "Function.Embedding ProximityGap.errorBound ReedSolomon.sqrtRate NNReal.instZero Preorder.toLE PartialOrder.toPreorder NNReal.instPartialOrder NNReal.instSub NNReal.instOne NNReal.instDiv AddMonoidWithOne.toNatCast",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3905-fc70c90eaf76-510b8302ed37.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:10:47.430Z",
+      "updatedAt": "2026-12-26T21:10:52.511Z",
       "commentId": 8088152216,
       "githubAuthorId": 280338079,
       "prCreatedAt": "2026-12-26T07:56:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:10:52.511Z"
     },
     {
       "id": "pr-3897-e919e81283b7-a021c87e4972",
