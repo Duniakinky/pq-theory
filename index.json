@@ -15,7 +15,7 @@
       "title": "T5.3: below half the distance h ≥ 2 row-span words decide joint proximity iff e+1 < 1+q+…+q^h (affine: q+…+q^h), any module code; flat CA error = line CA error",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddCommGroup.toAddCommMonoid Pi.addCommMonoid Pi.Function.module NNReal.instSemiring NNReal.instPartialOrder NNReal.instFloorSemiring Distrib.toMul",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "263",
         "initial_points": "9347",
@@ -36,15 +36,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-3911-6cf6a83f4939-198b65736d1e",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-3911-6cf6a83f4939-198b65736d1e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:49:23.513Z",
+      "updatedAt": "2026-12-26T21:49:30.496Z",
       "commentId": 8095376521,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-26T09:23:46Z",
