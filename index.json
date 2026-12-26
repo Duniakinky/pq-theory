@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "T1.4: exact adaptive-strategy law of the CM26 compressed permutation oracle: fixed-point law and identity optimality",
       "targets": "NegZeroClass.toZero SubNegZeroMonoid.toNegZeroClass SubtractionMonoid.toSubNegZeroMonoid SubtractionCommMonoid.toSubtractionMonoid AddCommGroup.toDivisionAddCommMonoid Quantum.PermDatabase Quantum.PermDatabase.instFintype DFunLike.coe",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-3912-78b5b5a9885c-d13533ba8551.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:25:00.433Z",
+      "updatedAt": "2026-12-26T21:25:06.510Z",
       "commentId": 8089767435,
       "githubAuthorId": 156547735,
       "prCreatedAt": "2026-12-26T09:26:21Z",
