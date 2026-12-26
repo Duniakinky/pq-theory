@@ -14,18 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: cyclic filter channel exact frontier for Reed-Solomon codes on a roots-of-unity domain - spectral vanishing iff, kernel/image classification (formal)",
       "targets": "MulZeroClass.toZero Function.Embedding NPow.toPow Monoid.toNPow Semiring.toMonoid CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne",
-      "status": "provisional",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3718-ebcdc67a18f5-44c208557d14.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52015257341",
-      "updatedAt": "2026-12-26T23:32:17.002Z",
+      "updatedAt": "2026-12-26T23:32:22.237Z",
       "commentId": 8066102754,
       "mergeFailedAt": "2026-12-26T22:25:26.156Z",
       "githubAuthorId": 282222864,
       "prCreatedAt": "2026-12-25T12:27:25Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false
     },
     {
       "id": "pr-3938-98aa0060d4bf-064066d8cb54",
