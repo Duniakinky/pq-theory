@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-3912-78b5b5a9885c-d13533ba8551",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-2167-eb9b4ea6d81c-4d389efc8189",
+            "points": "62",
+            "reason_excerpt": "The verified proof body of CMAdaptive.result uses #2167 in two essential ways. First, the bundle lemmas (fwd_apply, inv_apply, fwd_col, C_one_one, C_one_one_ne, colsum, and the one/erase support helpers) drive the amp_gen and per_y computations. These give the closed-form amplitude and the per-answer values (N^2-N+1)^2/N^5 and 1/N^5 for a strategy-chosen inverse input. The support-collapse lemma is a generalization of the #2167 machinery. Second, cpPerm_two_query_laws.1 is rewritten in the proof of the identity-optimality conjunct to evaluate the identity round trip. That value is then compare",
+            "reason_hash": "5075f61384b9f3475a87fee1be8191311867f1bf7b4fc860de79341c1b3e55b1"
+          }
+        ],
+        "reason": "The only eligible dependency, #2167, is used substantively in the proof body of the downstream result, with verified proof_body_use. It supplies the core amplitude and support-collapse infrastructure and the identity-strategy value. The downstream result is a bounded extension and the identity-case use is routine, so this earns well-supported substantive reuse (band 2) but not unusually strong impact (band 3). One band-2 award uses 2 of the 3 allowed bands, and the remaining reserve is returned to the downstream contributor."
+      },
       "dependencies": [
         "pr-2167-eb9b4ea6d81c-4d389efc8189"
       ],
       "report": "reports/pr-3912-78b5b5a9885c-d13533ba8551.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:47:56.165Z",
+      "updatedAt": "2026-12-26T21:48:03.698Z",
       "commentId": 8089767435,
       "githubAuthorId": 156547735,
       "prCreatedAt": "2026-12-26T09:26:21Z",
