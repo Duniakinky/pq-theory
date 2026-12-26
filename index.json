@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-3911-6cf6a83f4939-198b65736d1e",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 3911,
+      "head": "6cf6a83f4939244428573ccf4cc40d7bd0fa9433",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
+      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "T5.3: below half the distance h ≥ 2 row-span words decide joint proximity iff e+1 < 1+q+…+q^h (affine: q+…+q^h), any module code; flat CA error = line CA error",
+      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddCommGroup.toAddCommMonoid Pi.addCommMonoid Pi.Function.module NNReal.instSemiring NNReal.instPartialOrder NNReal.instFloorSemiring Distrib.toMul",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "263",
+        "initial_points": "9347",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9610",
+        "problem": "pq-theory",
+        "returned_points": "1507",
+        "total_award_budgets": "461025",
+        "total_awarded": "459830",
+        "total_impact_points": "8293",
+        "total_initial_points": "451537",
+        "total_note_points": "0",
+        "total_reserved_points": "1195",
+        "total_returned_points": "86472",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-3911-6cf6a83f4939-198b65736d1e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-2688-870cb90cfb38-4fe219239948",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible record proves that, \"if every stack ... that is not jointly δ_int-close has a δ_fld-far point on its affine flat,\" the affine-space and line CA errors coincide. Verified proof-body use applies this transfer theorem in downstream part (3), after the downstream argument establishes its far-point hypothesis. This supplies the exact error equality for module alphabets and potentially unequal radii, rather than merely notation, an import, or a citation. Replacing it would require another mathematical transfer argument. Its demonstrated r",
+            "reason_hash": "eaa379364f98611ab4e0f86b32feec449504521c1b8d097226109ae6e2eeda1e"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point attribution reserve. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The evidence supports a distinct earlier transfer theorem used in a later specialization, not circular attribution or duplicate credit for the downstream thresholds. No additional award is justified by citations, unused results, or account arrangements."
+      },
+      "dependencies": [
+        "pr-2688-870cb90cfb38-4fe219239948"
+      ],
+      "report": "reports/pr-3911-6cf6a83f4939-198b65736d1e.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
+      "updatedAt": "2026-12-26T21:48:25.551Z",
+      "commentId": 8095376521,
+      "githubAuthorId": 348353396,
+      "prCreatedAt": "2026-12-26T09:23:46Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-26T21:40:35.694Z"
+    },
+    {
       "id": "pr-3912-78b5b5a9885c-d13533ba8551",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -67,74 +135,6 @@
       "prCreatedAt": "2026-12-26T09:26:21Z",
       "needsResume": true,
       "decidedAt": "2026-12-26T21:46:31.261Z"
-    },
-    {
-      "id": "pr-3911-6cf6a83f4939-198b65736d1e",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 3911,
-      "head": "6cf6a83f4939244428573ccf4cc40d7bd0fa9433",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
-      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "T5.3: below half the distance h ≥ 2 row-span words decide joint proximity iff e+1 < 1+q+…+q^h (affine: q+…+q^h), any module code; flat CA error = line CA error",
-      "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield AddCommGroup.toAddCommMonoid Pi.addCommMonoid Pi.Function.module NNReal.instSemiring NNReal.instPartialOrder NNReal.instFloorSemiring Distrib.toMul",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "263",
-        "initial_points": "9347",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "9610",
-        "problem": "pq-theory",
-        "returned_points": "1507",
-        "total_award_budgets": "461025",
-        "total_awarded": "459830",
-        "total_impact_points": "8293",
-        "total_initial_points": "451537",
-        "total_note_points": "0",
-        "total_reserved_points": "1195",
-        "total_returned_points": "86472",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-3911-6cf6a83f4939-198b65736d1e",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-2688-870cb90cfb38-4fe219239948",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible record proves that, \"if every stack ... that is not jointly δ_int-close has a δ_fld-far point on its affine flat,\" the affine-space and line CA errors coincide. Verified proof-body use applies this transfer theorem in downstream part (3), after the downstream argument establishes its far-point hypothesis. This supplies the exact error equality for module alphabets and potentially unequal radii, rather than merely notation, an import, or a citation. Replacing it would require another mathematical transfer argument. Its demonstrated r",
-            "reason_hash": "eaa379364f98611ab4e0f86b32feec449504521c1b8d097226109ae6e2eeda1e"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point attribution reserve. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The evidence supports a distinct earlier transfer theorem used in a later specialization, not circular attribution or duplicate credit for the downstream thresholds. No additional award is justified by citations, unused results, or account arrangements."
-      },
-      "dependencies": [
-        "pr-2688-870cb90cfb38-4fe219239948"
-      ],
-      "report": "reports/pr-3911-6cf6a83f4939-198b65736d1e.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:43:24.934Z",
-      "commentId": 8095376521,
-      "githubAuthorId": 348353396,
-      "prCreatedAt": "2026-12-26T09:23:46Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-26T21:40:35.694Z"
     },
     {
       "id": "pr-3757-aebd78f32a83-5e00ff3cf127",
