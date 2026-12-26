@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-3911-6cf6a83f4939-198b65736d1e",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-2688-870cb90cfb38-4fe219239948",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the eligible record proves that, \"if every stack ... that is not jointly δ_int-close has a δ_fld-far point on its affine flat,\" the affine-space and line CA errors coincide. Verified proof-body use applies this transfer theorem in downstream part (3), after the downstream argument establishes its far-point hypothesis. This supplies the exact error equality for module alphabets and potentially unequal radii, rather than merely notation, an import, or a citation. Replacing it would require another mathematical transfer argument. Its demonstrated r",
+            "reason_hash": "eaa379364f98611ab4e0f86b32feec449504521c1b8d097226109ae6e2eeda1e"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point attribution reserve. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The evidence supports a distinct earlier transfer theorem used in a later specialization, not circular attribution or duplicate credit for the downstream thresholds. No additional award is justified by citations, unused results, or account arrangements."
+      },
       "dependencies": [
         "pr-2688-870cb90cfb38-4fe219239948"
       ],
       "report": "reports/pr-3911-6cf6a83f4939-198b65736d1e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/51992702134",
-      "updatedAt": "2026-12-26T21:43:11.983Z",
+      "updatedAt": "2026-12-26T21:43:18.444Z",
       "commentId": 8095376521,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-26T09:23:46Z",
