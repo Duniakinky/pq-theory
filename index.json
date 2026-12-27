@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Summit T1: checked-read defect energy exact frontier - transition-weighted label separation (formal)",
       "targets": "Quantum.Database Pi.instFintype Quantum.checkedReadDefect InvolutiveStar.toStar StarAddMonoid.toInvolutiveStar AddCommMonoid.toAddMonoid NonUnitalNonAssocSemiring.toAddCommMonoid NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3968-52caf860bebc-ae1f76e5ee05.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:35:14.410Z",
+      "updatedAt": "2026-12-27T01:35:18.571Z",
       "commentId": 8096714047,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-26T15:34:36Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T01:35:18.571Z"
     },
     {
       "id": "pr-3967-2ed55ee32068-704887514735",
