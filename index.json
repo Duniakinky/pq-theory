@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: exact jagged-padding kernel list-size - q^P dense extensions, evaluation fibres q^(P-1) if a padded weight is nonzero (formal)",
       "targets": "SetLike.coe NPow.toPow Monoid.toNPow Compl.compl BooleanAlgebra.toCompl SetLike.instMembership MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Semiring.toAddCommMonoid Distrib.toMul Field lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3937-ddd01da3f62f-a58d10e10e67.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:58:18.022Z",
+      "updatedAt": "2026-12-27T01:58:24.208Z",
       "commentId": 8093340941,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-26T12:46:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:58:24.208Z"
     },
     {
       "id": "pr-3936-782cb0b52eaa-63f7d632e9de",
