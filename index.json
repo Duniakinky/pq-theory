@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: WHIR eqKernel is the Lagrange basis of the Boolean cube, delta and partition of unity (formal)",
       "targets": "NPow.toPow Monoid.toNPow Whir.eqKernel Whir.bitsOf AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing MulZeroClass.toZero CommSemiring.toSemiring CommRing.toCommSemiring Semiring.toAddCommMonoid",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4004-09a75b7dd9c9-e67bf29f2bf7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T05:15:21.784Z",
+      "updatedAt": "2026-12-27T05:15:27.219Z",
       "commentId": 8099245017,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-26T17:40:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:15:27.219Z"
     },
     {
       "id": "pr-4001-2242ef4466a3-3d8785d5bbfc",
