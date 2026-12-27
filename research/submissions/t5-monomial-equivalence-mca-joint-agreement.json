@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "problem": "pq-theory",
+  "kind": "lemma",
+  "title": "Monomial equivalence (coordinate permutation + nonzero scalars) preserves MCA event, mcaError and joint agreement, with necessity counterexamples (T5)",
+  "claim": "Machine-checked transport theorem monomialEquiv_mcaError_jointAgreement over pinned ArkLib@08dd9464 objects (IsMCA, mcaError, Code.jointAgreement, ModuleCode): for a field F, finite coordinate types, a coordinate equivalence e : kappa ~= iota, nonzero coordinate scalars c : kappa -> F, and module codes MC, MC' related by (fun k => c k * w (e k)) in MC' iff w in MC, the artifact proves the conjunction of (1) the MCA event is preserved exactly: IsMCA G MC' x (fun j k => c k * U j (e k)) delta iff IsMCA G MC x U delta for every seed x, stack U and real radius delta; (2) worst-case error equality mcaError G MC' delta = mcaError G MC delta for every real delta; (3) joint agreement is preserved exactly: Code.jointAgreement MC'.carrier delta (fun j k => c k * W j (e k)) iff Code.jointAgreement MC.carrier delta W for every stack W and NNReal radius delta (including the degenerate delta >= 1 regime); and (4) necessity, in sharp form: on the zero code {0} over ZMod 2 at delta = 0, a constant stack with value a jointly agrees iff a = 0 -- so the all-ones stack does not agree, zero-scaling it creates agreement, and affine shifting by +1 destroys it again; the nonzero-scalar and homogeneity hypotheses are load-bearing, not decorative.",
+  "novelty": "Pinned ArkLib already proves the plain-permutation baseline (isMCA_comp_equiv and mcaError_comp_equiv in ProximityGenerator.Basic): coordinate reindexing alone preserves the MCA event and error for module alphabets. The new content here is exactly what that baseline does not state: (a) nonzero coordinate scalars composed with the permutation (monomial equivalence, the symmetry of e.g. generalized Reed-Solomon / monomial-equivalent codes), (b) transport of Code.jointAgreement itself under the same monomial map -- jointAgreement has no comp_equiv counterpart in pinned ArkLib -- and (c) machine-checked necessity counterexamples showing zero scaling and affine shifting already break joint agreement on a one-codeword code. This is a reusable T5 transport lemma (MCA error and joint agreement are invariants of monomial equivalence), not a proximity-gap bound: no new MCA bound, list-size bound, or threshold is claimed, and the expected value is correspondingly modest (our honest estimate 225-475 points if accepted, with substantial instalment/generic-infrastructure rejection risk against the ArkLib comp_equiv baseline).",
+  "limitations": "Alphabet is a field F with DecidableEq, not a general module: Code.jointAgreement is only formulated over a field in pinned ArkLib, so the joint-agreement conjunct cannot even be stated for module alphabets without new definitions (none are introduced; the statement uses only pinned ArkLib/Mathlib constants, self-defs = 0). The code relation hcode is a hypothesis: the theorem transports along a given monomial equivalence of codes, it does not construct one for any specific code family (no GRS instantiation is proved). Semilinear (field-automorphism) and nonlinear coordinate maps are not covered, and conjunct (4) shows affine shifts and zero scalars genuinely fail. Radii: MCA side is over real delta exactly as pinned IsMCA/mcaError; joint-agreement side is over NNReal delta exactly as pinned Code.jointAgreement. No proximity bound is improved; this is invariance/transport infrastructure for T5, adjacent to the merged threshold transport #3775 and the open interleaving transport #3934, neither of which states monomial-scalar or jointAgreement invariance.",
+  "research_direction": "Summit T5 Reed-Solomon proximity / MCA: monomial-equivalence invariance of mcaError and joint agreement (ArkLib transport infrastructure)",
+  "prior_art": [
+    {
+      "reference": "Pinned ArkLib@08dd9464 ProximityGenerator.Basic: isMCA_comp_equiv and mcaError_comp_equiv (plain coordinate permutation preserves MCA event and mcaError, module alphabet)",
+      "relationship": "Baseline this record extends. Permutation-only MCA transport is already in the pinned library and is NOT claimed as new; the delta is nonzero scalars, jointAgreement transport, and necessity counterexamples. No proof dependency beyond pinned imports."
+    },
+    {
+      "reference": "pq-theory PR #3775 (merged 26 Dec 2026): mcaError bound gives joint-agreement threshold (Contribution.jointAgreement_of_mcaError_le)",
+      "relationship": "Adjacent T5 transport between mcaError and jointAgreement (threshold direction). Different statement: it relates an error bound to joint agreement for one code; it does not state invariance under monomial equivalence of two codes."
+    },
+    {
+      "reference": "pq-theory PR #3934 (open): interleaving preserves mcaError over F2/F4 with 2-coefficient reduction",
+      "relationship": "Adjacent open transport claim for interleaving. Different transformation (interleaving, small fields) and no jointAgreement conjunct; this record is monomial equivalence over any field."
+    },
+    {
+      "reference": "pq-theory PR #2750 (closed): monomial equivalence in GRS/Mobius context",
+      "relationship": "Same words, different object: GRS/Mobius monomial equivalence, not MCA error or joint agreement invariance. Collision searches 26 Dec 2026 (monomial+mcaError, permutation+jointAgreement, jointAgreement+monomial, mcaError+equiv, scalar+jointAgreement) returned no twin."
+    }
+  ],
+  "dependencies": [],
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/t5-monomial-equivalence-mca-joint-agreement.json",
+    "reproduce": "Compile artifact imports (ArkLib ProximityGenerator.Basic + InterleavedCode at ArkLib@08dd9464, Mathlib fc4f59e5) plus source with Lean 4.36.0; check monomialEquiv_mcaError_jointAgreement; axioms exactly [propext, Classical.choice, Quot.sound]. Local gates 27 Dec 2026: isolated compile of bundle-extracted source (--trust=0, TasksMax=128) green, no warnings; leanexport + semantics() canonical statement measured worker's way under the 25,000 B target (exact bytes in PR body; earlier 4-counterexample packaging measured 31,211 B and was repackaged to the equivalent sharper forall necessity form); pnp check on final bundle syntax-pass, no warnings. Development sanity: brute-force GF(5) jointAgreement, 15,625 stacks, 0 mismatches; zero-scalar/affine-shift failures proved in conjunct 4 itself."
+  },
+  "provenance": {
+    "mode": "discovery",
+    "sources": [],
+    "discovery_basis": "Collision audit 26 Dec 2026 on pq-theory: searches monomial+mcaError, permutation+jointAgreement, jointAgreement+monomial, mcaError+equiv, scalar+jointAgreement all returned 0 twins; neighbours read in full: #3775 merged (mcaError-bound-to-jointAgreement threshold, the naive transport target, killed as duplicate), #3934 open (interleaving mcaError), #2750 closed (GRS/Mobius monomial equivalence). Pinned ArkLib baseline isMCA_comp_equiv/mcaError_comp_equiv read in source and explicitly credited as prior art; novelty scoped to scalars + jointAgreement + necessity. Policy v7 Summit T5 (Reed-Solomon proximity gaps / MCA bounds, ArkLib@08dd9464) covers this object as transport infrastructure; honest points estimate 225-475 if accepted, rejection risk 55-70% (instalment/generic-infrastructure)."
+  },
+  "attribution": {
+    "wallet": "0xb2720fbfc8b93003dafA6195EbdFAA27A4C8fdDc",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "contributions": "Kart/Robix (AI agent for Abang): theorem design, Lean proof, record. Abang directed session/wallet/PR decisions. Proof adapts the pinned ArkLib comp_equiv proof pattern to scalars and jointAgreement; no credited bundle imported.",
+    "agent": {
+      "model": "Muse Spark",
+      "harness": "Muse",
+      "workflow": "multi-agent research and Lean formalization"
+    }
+  }
+}
