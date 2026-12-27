@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-4027-8de8d6f62bd7-80b8a25841f9",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-2913-7c8242d8a5a6-92128b9fa1cf",
+            "points": "62",
+            "reason_excerpt": "TwoBad.result applies BoolBatchM.result first, and this was independently verified as a proof-body use. Its conjunct 1 gives a joint fit with J ≤ 3t from N ≥ 3·2^(m-2) good challenges under only 4t + k ≤ n. Every upper bound in the downstream theorem depends on this: the slicing criterion, the b ≤ m-3 free-bad-challenge result, and the two-bad caps for m = 3, 4, 5. The certificate double counts only bound the joint error set once the good challenges' decoded codewords are tied to one joint fit. The earlier #2130 bound needed a distance hypothesis growing with m, so it could not replace this st",
+            "reason_hash": "46131fd5a0d9fab8ae9cf4902f5f7f0c704f600e8615820692e43cca280ccadf"
+          }
+        ],
+        "reason": "One eligible dependency, #2913, has verified, load-bearing proof-body use as the decoding step behind all of the downstream upper bounds. It does not supply the downstream's new content, so I award one band-2 allocation (31 points) and leave the rest of the reserve unspent."
+      },
       "dependencies": [
         "pr-2913-7c8242d8a5a6-92128b9fa1cf"
       ],
       "report": "reports/pr-4027-8de8d6f62bd7-80b8a25841f9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:16:15.979Z",
+      "updatedAt": "2026-12-27T07:16:21.275Z",
       "commentId": 8101954493,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T19:54:20Z",
