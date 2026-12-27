@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "T5 curve-mismatch counting bound sharp for all ell,e: ell(e+1) challenges attain card_le_mul_add_one_of_curve_mismatch",
       "targets": "Function.Injective SetLike.instMembership Semiring.toAddCommMonoid CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield HSMul.hSMul Distrib.toMul NPow.toPow Monoid.toNPow Semiring.toMonoid Field SampleableType lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4045-340e6c80246d-3735fd3ddf6f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52080119737",
-      "updatedAt": "2026-12-27T08:19:05.405Z",
+      "updatedAt": "2026-12-27T08:19:10.677Z",
       "commentId": 8104671603,
       "githubAuthorId": 280339071,
       "prCreatedAt": "2026-12-26T22:19:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T08:19:10.677Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
