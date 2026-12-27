@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: inverse-cube centre 1/x^3 vs RS dimension two exact agreement frontier at three positions (formal)",
       "targets": "Function.Injective MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Inv.inv InvOneClass.toInv DivInvOneMonoid.toInvOneClass DivisionMonoid.toDivInvOneMonoid DivisionCommMonoid.toDivisionMonoid",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3973-85546fb95d16-1ea4ef8bc18a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T02:52:30.840Z",
+      "updatedAt": "2026-12-27T02:52:35.702Z",
       "commentId": 8096896512,
       "githubAuthorId": 283516480,
       "prCreatedAt": "2026-12-26T15:43:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T02:52:35.702Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
