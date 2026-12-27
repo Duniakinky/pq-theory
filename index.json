@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "T5: Jo26's interleaving factor (q^s-1)/(q^(s-1)(q-1)) on mcaError is never attained at s ≥ 3 rows, for every field, module code, generator and radius",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield CoreDefinitions.Generator CoreDefinitions.mcaError Code.InterleavedSymbol Pi.addCommMonoid Pi.Function.module Code.CodeInterleavable.interleaveCode",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3960-97b6ff215f6e-73faba87ffee.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:03:21.106Z",
+      "updatedAt": "2026-12-27T01:03:25.897Z",
       "commentId": 8095876873,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T14:49:37Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T01:03:25.897Z"
     },
     {
       "id": "pr-3956-323c48a8f07c-6c93a50053f5",
