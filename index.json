@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "PolyFun's second-order polynomials: the substitution laws, the oracle-depth growth frontier, and which monotonicity hypothesis is real",
       "targets": "Complexity.SecondOrderPolynomial Complexity.SecondOrderPolynomial.comp Complexity.SecondOrderPolynomial.input Complexity.SecondOrderPolynomial.subst Complexity.SecondOrderPolynomial.oracle Complexity.SecondOrderPolynomial.reindex",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3980-0ab997f0a0b3-14af75021578.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T04:20:31.713Z",
+      "updatedAt": "2026-12-27T04:20:37.196Z",
       "commentId": 8097193223,
       "githubAuthorId": 24326482,
       "prCreatedAt": "2026-12-26T15:58:17Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:20:37.196Z"
     },
     {
       "id": "pr-3959-1b218a648bb6-53f1ae8921a8",
