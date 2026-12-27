@@ -21,13 +21,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-3950-b21faad3ad5b-1f76dda84f53",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-3361-63c121a98c6f-39236705d278",
+            "points": "120",
+            "reason_excerpt": "The downstream proof explicitly applies the dependency's boundary-value results, parts (6) and (7), at degree d + 1 and loss 1. These supply the exact values transferred through the new one-round bridge into downstream conclusions (3)–(5), and subsequently used to prove the strict separation in (6). This is substantive reuse of specific mathematical results, not citation-only use or routine infrastructure. Credit is consolidated into one award; the bridge and the separation are not counted as additional upstream contributions.",
+            "reason_hash": "b37a0f76d37af9e9f6b1c8300c3d07abcda595771d8aaa7deb927b296aec7d1c"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 120 points from the existing 180-point reserve. The verified proof-body applications establish meaningful reuse despite the eligible claim excerpt being truncated before the relevant parts. The evidence supports band2, but not unusually strong impact warranting band3. No separate award is made for repeated applications of the same boundary results. The remaining 60 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-3361-63c121a98c6f-39236705d278"
       ],
       "report": "reports/pr-3950-b21faad3ad5b-1f76dda84f53.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:41:51.320Z",
+      "updatedAt": "2026-12-27T00:41:56.552Z",
       "commentId": 8094705698,
       "githubAuthorId": 96648441,
       "prCreatedAt": "2026-12-26T13:52:56Z",
