@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5.2/T5.4: cubic-extension trace centre Tr_3(x) vs RS(r^3,2) exact spectrum {0,1,r,r^2}, resonant list r^4 at r, list r at r^2",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing NPow.toPow Monoid.toNPow Distrib.toAdd CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Semiring.toMonoid Distrib.toMul",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3963-dd89ea053d80-55ef6e3a3883.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:38:28.755Z",
+      "updatedAt": "2026-12-27T01:38:34.018Z",
       "commentId": 8096390854,
       "githubAuthorId": 133696369,
       "prCreatedAt": "2026-12-26T15:19:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:38:34.018Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
