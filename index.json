@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "ArkLib capacity line agreement, the gap-one frontier: at gap 1 it collapses to budget nonnegativity, and below 1 the zero budget fails",
       "targets": "ReedSolomon.HasCapacityLineAgreement Function.Embedding ReedSolomon.LineExactAgreementBound lambda Field",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3977-6bf455f74429-587075c6ccf7.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T03:11:18.197Z",
+      "updatedAt": "2026-12-27T03:11:23.432Z",
       "commentId": 8097146998,
       "githubAuthorId": 24326482,
       "prCreatedAt": "2026-12-26T15:55:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:11:23.432Z"
     },
     {
       "id": "pr-3975-1b45cf1577ad-6ef48be397e1",
