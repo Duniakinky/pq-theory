@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: counting-oracle query-bound bridge exact - predicate total count soundness with initial-count and bind splice (formal)",
       "targets": "OracleComp.IsQueryBoundP SetLike.instMembership OracleSpec.QueryCount MonadAttach.support PFunctor.FreeM.instMonadAttach OracleSpec.toPFunctor countingOracle.simulate PFunctor.FreeM.instBind Pi.instZero MulZeroClass.toZero OracleSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4012-53900f3094b2-ec03d5756706.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T05:41:03.014Z",
+      "updatedAt": "2026-12-27T05:41:09.644Z",
       "commentId": 8100581356,
       "githubAuthorId": 280398212,
       "prCreatedAt": "2026-12-26T18:46:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:41:09.644Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
