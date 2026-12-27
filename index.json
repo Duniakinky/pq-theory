@@ -14,13 +14,15 @@
       "verification": "verified",
       "title": "Summit T5: one ArkLib folding round equals the single-round equal-degree MCA error; exact foldingMcaError on the open column n = d + 2 (formal)",
       "targets": "Function.Embedding ReedSolomon.foldingMcaError ReedSolomon.equalDegreeMcaError ReedSolomon.badFoldingRoundError ENNReal.ofReal DivInvMonoid.toDiv NPow.toPow Monoid.toNPow Preorder.toLT PartialOrder.toPreorder ENNReal.instPartialOrder Field",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-3361-63c121a98c6f-39236705d278"
+      ],
       "report": "reports/pr-3950-b21faad3ad5b-1f76dda84f53.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:31:39.066Z",
+      "updatedAt": "2026-12-27T00:31:44.603Z",
       "commentId": 8094705698,
       "githubAuthorId": 96648441,
       "prCreatedAt": "2026-12-26T13:52:56Z",
