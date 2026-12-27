@@ -14,19 +14,25 @@
       "verification": "verified",
       "title": "T5.3: odd q, ℓ ≥ 2: affine-space CA error at proximity loss one first fails at t+1 = 2q−1, exactly (q²−q+1)/q²; ε = 1/q if t+1 > 3e (ℓ ≤ 2 or t+1 < q²)",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield FloorRing.toFloorSemiring NNReal.toReal ProximityGap.caError Ring.toAddCommGroup DivisionRing.toRing Field.toDivisionRing Semiring.toModule",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-3790-21f87bd79b77-37a02c995dee"
       ],
       "report": "reports/pr-3970-4899f4101c53-d4cfe26dbecd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T02:19:32.369Z",
+      "updatedAt": "2026-12-27T02:19:38.892Z",
       "commentId": 8096964115,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T15:40:23Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-27T02:19:38.892Z"
     },
     {
       "id": "pr-3969-34e2e33f8951-ce7881a3479c",
