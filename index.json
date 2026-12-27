@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Zero-arity challenge tree is structured and accepting for every verifier yet has no transcript or leaf path",
       "targets": "Direction.V_to_P ProtocolSpec.ChallengeTree ProtocolSpec.ChallengeIdx ProtocolSpec.ChallengeTree.chalNode ProtocolSpec.dir ProtocolSpec.Challenge ProtocolSpec.FullTranscript ProtocolSpec.ChallengeTree.fullTranscripts",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4028-f531157d4c90-f7bc89477c2e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:14:06.672Z",
+      "updatedAt": "2026-12-27T07:14:11.885Z",
       "commentId": 8101981278,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-26T19:58:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T07:14:11.885Z"
     },
     {
       "id": "pr-4027-8de8d6f62bd7-80b8a25841f9",
