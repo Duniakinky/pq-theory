@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: Reed-Solomon agreement rigidity exact frontier - agreement k forces equality, agreement k-1 forces node-polynomial difference (formal)",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Polynomial.natDegree SetLike.instMembership Polynomial.eval SubNegMonoid.toSub AddGroup.toSubNegMonoid AddGroupWithOne.toAddGroup Ring.toAddGroupWithOne",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4020-ac292dae94b1-020e1407aa3b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T06:18:50.622Z",
+      "updatedAt": "2026-12-27T06:18:57.004Z",
       "commentId": 8101267855,
       "githubAuthorId": 322332735,
       "prCreatedAt": "2026-12-26T19:21:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T06:18:57.004Z"
     },
     {
       "id": "pr-4021-231976a412f7-1710af4bf07d",
