@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Level soundness of the ArkLib relative fold round check: a passing round escapes on at most budget * q challenges, a k-round level on at most k * budget * q",
       "targets": "Function.Embedding ReedSolomon.roundBlockLength ReedSolomon.checkAffineFoldLevel CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield RingHom.id Semiring.toNonAssocSemiring Pi.addCommMonoid AddMonoidAlgebra.instAddCommMonoid",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3898-8d9f82da63e9-ffd18a2d4f13.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T05:26:16.255Z",
+      "updatedAt": "2026-12-27T05:26:19.920Z",
       "commentId": 8087597860,
       "githubAuthorId": 19184636,
       "prCreatedAt": "2026-12-26T07:26:42Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T05:26:19.920Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
