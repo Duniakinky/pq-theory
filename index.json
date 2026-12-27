@@ -11,17 +11,19 @@
       "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
       "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
       "title": "Submission PR #3915",
-      "status": "verifying",
+      "status": "invalid",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3915-169793ebf05d-9e274c38c519.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52080119737",
-      "updatedAt": "2026-12-27T08:20:50.771Z",
+      "updatedAt": "2026-12-27T08:21:15.977Z",
       "commentId": 8090236493,
       "githubAuthorId": 39459650,
       "prCreatedAt": "2026-12-26T09:47:26Z",
-      "needsResume": true
+      "failureKind": "checker-limit",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T08:21:15.977Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
