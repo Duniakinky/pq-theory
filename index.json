@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: Elligator2 exact frontier: exactly one Montgomery candidate lifts, degenerate locus (formal)",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toMul Distrib.toAdd AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3986-12ba67dd8421-496fcd1a6ac9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T02:31:56.114Z",
+      "updatedAt": "2026-12-27T02:32:01.445Z",
       "commentId": 8097508489,
       "githubAuthorId": 280564327,
       "prCreatedAt": "2026-12-26T16:13:09Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T02:32:01.445Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
