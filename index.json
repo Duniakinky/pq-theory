@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: VCVio CommitmentScheme perfect-binding exact iff: zero binding advantage for every adversary iff no double opening (formal)",
       "targets": "CommitmentScheme.BindingAdversary CommitmentScheme.bindingAdvantage ENNReal.instZero MonadAttach.support PFunctor.FreeM.instMonadAttach OracleSpec.toPFunctor CommitmentScheme.setup CommitmentScheme.verify CommitmentScheme ENNReal ProbComp",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4035-0abfed56af34-532fd4098349.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52080119737",
-      "updatedAt": "2026-12-27T08:29:49.229Z",
+      "updatedAt": "2026-12-27T08:29:54.340Z",
       "commentId": 8103197278,
       "githubAuthorId": 280228025,
       "prCreatedAt": "2026-12-26T20:58:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T08:29:54.340Z"
     },
     {
       "id": "pr-4049-147b65ac71bf-311b8a2841ef",
