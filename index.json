@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Summit T1: multi-database consistency discrepancy exact frontier - pi-tensor projectors at exact distance 1-(1-1/N)^(2D) (formal)",
       "targets": "OracleSpec.QueryLog OracleSpec.ofFn OracleSpec.QueryLog.Consistent NPow.toPow Monoid.toNPow Norm.norm Quantum.Database NormedRing.toNorm Pi.instFintype Quantum.piKron Quantum.compressedCheckProjector Quantum.checkProjector Inv.inv",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3944-2941aac8f752-90bef51b1de9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:10:29.213Z",
+      "updatedAt": "2026-12-27T00:10:34.357Z",
       "commentId": 8094187859,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-26T13:28:12Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T00:10:34.357Z"
     },
     {
       "id": "pr-3943-10d94e64d1c0-3d4899d29d50",
