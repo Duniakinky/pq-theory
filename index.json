@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: symbol-map list monotonicity exact threshold - injective or radius below 1/n",
       "targets": "Function.comp Code.closeCodewordsRel Function.Injective DivInvMonoid.toDiv ENat",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3966-fd59611176de-973e4451ef7e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:28:23.663Z",
+      "updatedAt": "2026-12-27T01:28:28.768Z",
       "commentId": 8096629951,
       "githubAuthorId": 280414527,
       "prCreatedAt": "2026-12-26T15:29:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:28:28.768Z"
     },
     {
       "id": "pr-3962-2b69194f5856-d10a41e8b03f",
