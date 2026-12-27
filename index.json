@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: exact Lasso decomposed-lookup list-size - fibre formula, uniqueness iff difference-collision-free, range characteristic frontier (formal)",
       "targets": "Distrib.toAdd CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield SubNegMonoid.toSub AddGroup.toSubNegMonoid AddGroupWithOne.toAddGroup Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4023-5d759e12c6ce-a5428953cfdd.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T06:39:32.765Z",
+      "updatedAt": "2026-12-27T06:39:39.162Z",
       "commentId": 8101493364,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-26T19:32:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T06:39:39.162Z"
     },
     {
       "id": "pr-4022-28050eccb581-ea42281b97db",
