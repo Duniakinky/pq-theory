@@ -15,7 +15,7 @@
       "title": "Summit T5: RS Boolean batching, 2 != 0: any b <= m-3 bad challenges cost nothing (radius 2t); two bad challenges exact for every m and distance (#3259's open)",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast Polynomial.eval AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "247",
         "initial_points": "17009",
@@ -36,15 +36,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-4027-8de8d6f62bd7-80b8a25841f9",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -61,7 +61,7 @@
       ],
       "report": "reports/pr-4027-8de8d6f62bd7-80b8a25841f9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:23:58.779Z",
+      "updatedAt": "2026-12-27T07:24:06.778Z",
       "commentId": 8101954493,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T19:54:20Z",
