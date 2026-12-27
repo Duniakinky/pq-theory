@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5.2/T5.4: cubic trace-square centre Tr_3(x)^2 vs RS(r^3,2) exact spectrum {0,1,2,r^2,2r^2}, list (r-1)/2 at 2r^2 above Johnson",
       "targets": "AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing NPow.toPow Monoid.toNPow Semiring.toMonoid CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toAdd Distrib.toMul",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3964-a2385f5665f1-dd7fd0792d54.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T02:14:58.009Z",
+      "updatedAt": "2026-12-27T02:15:03.769Z",
       "commentId": 8096409133,
       "githubAuthorId": 133696369,
       "prCreatedAt": "2026-12-26T15:20:01Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T02:15:03.769Z"
     },
     {
       "id": "pr-3934-c1f6757b3c16-33cc203ca8d9",
