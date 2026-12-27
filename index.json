@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1.4: pinned Matrix.pinch dephasing channel exact frontier, Frobenius drop exact",
       "targets": "InvolutiveStar.toStar StarAddMonoid.toInvolutiveStar AddCommMonoid.toAddMonoid NonUnitalNonAssocSemiring.toAddCommMonoid NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3998-d5ae8e8d67ed-07e3be83ec9e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T04:23:56.660Z",
+      "updatedAt": "2026-12-27T04:24:02.920Z",
       "commentId": 8098786341,
       "githubAuthorId": 280255806,
       "prCreatedAt": "2026-12-26T17:16:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:24:02.920Z"
     },
     {
       "id": "pr-3996-2501d683ab06-9373497a30a8",
