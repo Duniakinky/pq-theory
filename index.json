@@ -1,6 +1,74 @@
 {
   "entries": [
     {
+      "id": "pr-3950-b21faad3ad5b-1f76dda84f53",
+      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
+      "chainId": 61999,
+      "repository": "MuncleUscles/pq-theory",
+      "pr": 3950,
+      "head": "b21faad3ad5b7a2d669f34e14007811bb9c44500",
+      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
+      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
+      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Summit T5: one ArkLib folding round equals the single-round equal-degree MCA error; exact foldingMcaError on the open column n = d + 2 (formal)",
+      "targets": "Function.Embedding ReedSolomon.foldingMcaError ReedSolomon.equalDegreeMcaError ReedSolomon.badFoldingRoundError ENNReal.ofReal DivInvMonoid.toDiv NPow.toPow Monoid.toNPow Preorder.toLT PartialOrder.toPreorder ENNReal.instPartialOrder Field",
+      "status": "credited",
+      "points": "720",
+      "walletTotalPoints": {
+        "impact_points": "1003",
+        "initial_points": "21460",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "22463",
+        "problem": "pq-theory",
+        "returned_points": "2320",
+        "total_award_budgets": "470275",
+        "total_awarded": "468995",
+        "total_impact_points": "8417",
+        "total_initial_points": "460578",
+        "total_note_points": "0",
+        "total_reserved_points": "1280",
+        "total_returned_points": "88113",
+        "transferable": false
+      },
+      "awardBudget": "900",
+      "initialPaid": "720",
+      "impactReserve": "180",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-3950-b21faad3ad5b-1f76dda84f53",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-3361-63c121a98c6f-39236705d278",
+            "points": "120",
+            "reason_excerpt": "The downstream proof explicitly applies the dependency's boundary-value results, parts (6) and (7), at degree d + 1 and loss 1. These supply the exact values transferred through the new one-round bridge into downstream conclusions (3)–(5), and subsequently used to prove the strict separation in (6). This is substantive reuse of specific mathematical results, not citation-only use or routine infrastructure. Credit is consolidated into one award; the bridge and the separation are not counted as additional upstream contributions.",
+            "reason_hash": "b37a0f76d37af9e9f6b1c8300c3d07abcda595771d8aaa7deb927b296aec7d1c"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 120 points from the existing 180-point reserve. The verified proof-body applications establish meaningful reuse despite the eligible claim excerpt being truncated before the relevant parts. The evidence supports band2, but not unusually strong impact warranting band3. No separate award is made for repeated applications of the same boundary results. The remaining 60 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-3361-63c121a98c6f-39236705d278"
+      ],
+      "report": "reports/pr-3950-b21faad3ad5b-1f76dda84f53.json",
+      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
+      "updatedAt": "2026-12-27T00:48:27.467Z",
+      "commentId": 8094705698,
+      "githubAuthorId": 96648441,
+      "prCreatedAt": "2026-12-26T13:52:56Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T00:39:39.196Z"
+    },
+    {
       "id": "pr-3954-088b865905fd-568302df312a",
       "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
       "chainId": 61999,
@@ -97,74 +165,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-27T00:43:47.689Z"
-    },
-    {
-      "id": "pr-3950-b21faad3ad5b-1f76dda84f53",
-      "contract": "0x745225aF04b8e1C48c108e08D1d903e08c6fc664",
-      "chainId": 61999,
-      "repository": "MuncleUscles/pq-theory",
-      "pr": 3950,
-      "head": "b21faad3ad5b7a2d669f34e14007811bb9c44500",
-      "wallet": "0xE4077390fc54DE126a64F57aEFDcCDC36646893d",
-      "policy": "35337bf53ade61ccc7e6b1667cd6d2b66e974588c2bbdf0c4485955477daecad",
-      "protocolCommit": "6e34c17741299fb0226976b187af38eb8cc6bcf1",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Summit T5: one ArkLib folding round equals the single-round equal-degree MCA error; exact foldingMcaError on the open column n = d + 2 (formal)",
-      "targets": "Function.Embedding ReedSolomon.foldingMcaError ReedSolomon.equalDegreeMcaError ReedSolomon.badFoldingRoundError ENNReal.ofReal DivInvMonoid.toDiv NPow.toPow Monoid.toNPow Preorder.toLT PartialOrder.toPreorder ENNReal.instPartialOrder Field",
-      "status": "credited",
-      "points": "720",
-      "walletTotalPoints": {
-        "impact_points": "1003",
-        "initial_points": "21460",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "22463",
-        "problem": "pq-theory",
-        "returned_points": "2320",
-        "total_award_budgets": "470275",
-        "total_awarded": "468995",
-        "total_impact_points": "8417",
-        "total_initial_points": "460578",
-        "total_note_points": "0",
-        "total_reserved_points": "1280",
-        "total_returned_points": "88113",
-        "transferable": false
-      },
-      "awardBudget": "900",
-      "initialPaid": "720",
-      "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-3950-b21faad3ad5b-1f76dda84f53",
-        "status": "provisional",
-        "budget": 180,
-        "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-3361-63c121a98c6f-39236705d278",
-            "points": "120",
-            "reason_excerpt": "The downstream proof explicitly applies the dependency's boundary-value results, parts (6) and (7), at degree d + 1 and loss 1. These supply the exact values transferred through the new one-round bridge into downstream conclusions (3)–(5), and subsequently used to prove the strict separation in (6). This is substantive reuse of specific mathematical results, not citation-only use or routine infrastructure. Credit is consolidated into one award; the bridge and the separation are not counted as additional upstream contributions.",
-            "reason_hash": "b37a0f76d37af9e9f6b1c8300c3d07abcda595771d8aaa7deb927b296aec7d1c"
-          }
-        ],
-        "reason": "Allocate two bands, totaling 120 points from the existing 180-point reserve. The verified proof-body applications establish meaningful reuse despite the eligible claim excerpt being truncated before the relevant parts. The evidence supports band2, but not unusually strong impact warranting band3. No separate award is made for repeated applications of the same boundary results. The remaining 60 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-3361-63c121a98c6f-39236705d278"
-      ],
-      "report": "reports/pr-3950-b21faad3ad5b-1f76dda84f53.json",
-      "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:42:03.377Z",
-      "commentId": 8094705698,
-      "githubAuthorId": 96648441,
-      "prCreatedAt": "2026-12-26T13:52:56Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-27T00:39:39.196Z"
     },
     {
       "id": "pr-3949-fc2daa8122fe-471dd3bb69ba",
