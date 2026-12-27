@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: quartic quadratic-curve centre x^4+r*x^3+r^2*x^2 vs RS dimension two exact exceptional-challenge frontier at agreement four (formal)",
       "targets": "Function.Injective Distrib.toMul CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield NPow.toPow Monoid.toNPow Semiring.toMonoid Distrib.toAdd NegZeroClass.toNeg SubNegZeroMonoid.toNegZeroClass",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4001-2242ef4466a3-3d8785d5bbfc.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T05:13:28.699Z",
+      "updatedAt": "2026-12-27T05:13:34.686Z",
       "commentId": 8099066192,
       "githubAuthorId": 283516480,
       "prCreatedAt": "2026-12-26T17:30:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T05:13:34.686Z"
     },
     {
       "id": "pr-3988-d2d3a1af8e06-0253e170ba11",
