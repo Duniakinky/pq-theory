@@ -20,8 +20,9 @@
       "dependencies": [],
       "report": "reports/pr-4036-7e6770cde868-c47d37af09cf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T08:04:44.147Z",
+      "updatedAt": "2026-12-27T08:05:00.818Z",
       "commentId": 8103491234,
+      "creditDueAt": 1798358732317,
       "githubAuthorId": 279674179,
       "prCreatedAt": "2026-12-26T21:14:07Z",
       "needsResume": true
