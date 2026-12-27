@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Summit T5: exact Shout one-hot lookup list-size - binomial witness count, value fibre = table multiplicity iff characteristic frontier holds (formal)",
       "targets": "CommSemiring.toSemiring CommRing.toCommSemiring Distrib.toMul MulZeroClass.toZero AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing Semiring.toAddCommMonoid AddMonoidWithOne.toNatCast CommRing",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3961-ddc8abce6205-833eb7b01d63.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:05:11.932Z",
+      "updatedAt": "2026-12-27T01:05:15.968Z",
       "commentId": 8095948062,
       "githubAuthorId": 279906407,
       "prCreatedAt": "2026-12-26T14:57:26Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T01:05:15.968Z"
     },
     {
       "id": "pr-3960-97b6ff215f6e-73faba87ffee",
