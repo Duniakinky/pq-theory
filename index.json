@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "ArkLib certifiedContactRankBudget exact frontier: saturated/interior closed form, zero and full iff, M-fibre (formal)",
       "targets": "ReedSolomon.HiddenDerivative.certifiedContactRankBudget ReedSolomon.HiddenDerivative.contactThreshold Min.min ReedSolomon.HiddenDerivative.exhibitedKernelResidualCount ite",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4003-66cfdba1d1cc-6334e7895e9c.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:42:58.868Z",
+      "updatedAt": "2026-12-27T07:43:03.958Z",
       "commentId": 8099241391,
       "githubAuthorId": 280397898,
       "prCreatedAt": "2026-12-26T17:39:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T07:43:03.958Z"
     },
     {
       "id": "pr-4034-45e1b39c80cf-331d2c76b296",
