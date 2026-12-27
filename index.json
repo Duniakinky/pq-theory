@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "T1 round-by-round extraction bound: adaptive acceptance fraction at most sum of per-round errors",
       "targets": "RoundByRound.KnowledgeExtractionFamily RoundByRound.KnowledgeExtractionFamily.Challenge RoundByRound.KnowledgeExtractionFamily.ExtensionalConditions RoundByRound.KnowledgeExtractionFamily.Statement",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3976-12a766aa7f16-908202971b0a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T03:40:21.959Z",
+      "updatedAt": "2026-12-27T03:40:27.525Z",
       "commentId": 8097146133,
       "githubAuthorId": 282221833,
       "prCreatedAt": "2026-12-26T15:55:01Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:40:27.525Z"
     },
     {
       "id": "pr-3945-82b866b93e71-ddd527a8e0dd",
