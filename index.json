@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5: ArkLib badFoldingRoundError is bounded below by its round-zero error and equals 1 at n = d + 2 for every r >= 2 (formal)",
       "targets": "Function.Embedding ENNReal.instLE ReedSolomon.interleavedEqualDegreeMcaError NPow.toPow Monoid.toNPow ReedSolomon.badFoldingRoundError ENNReal.instOne Field ENNReal",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,11 +22,13 @@
       ],
       "report": "reports/pr-3954-088b865905fd-568302df312a.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:55:33.763Z",
+      "updatedAt": "2026-12-27T00:55:38.937Z",
       "commentId": 8095073621,
       "githubAuthorId": 96648441,
       "prCreatedAt": "2026-12-26T14:13:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T00:55:38.937Z"
     },
     {
       "id": "pr-3956-323c48a8f07c-6c93a50053f5",
