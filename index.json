@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Summit T5: RS Boolean batching, 2 != 0: any b <= m-3 bad challenges cost nothing (radius 2t); two bad challenges exact for every m and distance (#3259's open)",
       "targets": "CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Preorder.toLT WithBot.instPreorder Polynomial.degree WithBot.instNatCast Polynomial.eval AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-4027-8de8d6f62bd7-80b8a25841f9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:03:06.407Z",
+      "updatedAt": "2026-12-27T07:03:12.916Z",
       "commentId": 8101954493,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T19:54:20Z",
