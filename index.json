@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Summit T1: default extractor code sentinel exact frontier - unique undecodable value, unique length decoding (formal)",
       "targets": "Quantum.TpD Quantum.instFintypeTpD Quantum.TupleLen Quantum.TpDLen Quantum.TpDCode.decodeAt Quantum.TpDCode.ofFintype AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne CommRing.toRing ExistsUnique lambda",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3959-e8e0e36dabb1-14843b447a6e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:59:13.699Z",
+      "updatedAt": "2026-12-27T00:59:17.958Z",
       "commentId": 8095808777,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-26T14:49:19Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T00:59:17.958Z"
     },
     {
       "id": "pr-3954-088b865905fd-568302df312a",
