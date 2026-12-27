@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: affine centralizer frontier for dimension<=3 Reed-Solomon - exact iff classification of affine maps commuting with a genuine quadratic codeword",
       "targets": "MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toAdd Distrib.toMul AddMonoidWithOne.toOne AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3981-964fd72ff612-34f769259155.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T03:13:06.729Z",
+      "updatedAt": "2026-12-27T03:13:13.335Z",
       "commentId": 8097294032,
       "githubAuthorId": 283084622,
       "prCreatedAt": "2026-12-26T15:58:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:13:13.335Z"
     },
     {
       "id": "pr-3977-6bf455f74429-587075c6ccf7",
