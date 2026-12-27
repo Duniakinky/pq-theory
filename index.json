@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: ArkLib subset-agreement bound d/|Ch| is sharp: attained min(d,|Ch|)/|Ch|, probability 0/1 iff",
       "targets": "Preorder.toLE WithBot.instPreorder Polynomial.degree WithBot.instNatCast PFunctor.FreeM OracleSpec.toPFunctor OracleComp.instEvalDistSemantics OracleSpec.UniformAnswerMeasure.toAnswerMeasure OracleSpec.UniformAnswerMeasure.unifSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3956-323c48a8f07c-6c93a50053f5.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:00:44.255Z",
+      "updatedAt": "2026-12-27T01:00:49.753Z",
       "commentId": 8095168353,
       "githubAuthorId": 280230258,
       "prCreatedAt": "2026-12-26T14:19:00Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:00:49.753Z"
     },
     {
       "id": "pr-3959-e8e0e36dabb1-14843b447a6e",
