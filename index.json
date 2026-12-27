@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: AffineForm extraction exact frontier - eval fiber, two-point determination, verification trichotomy",
       "targets": "GroupModel.LinearFunctional.AffineForm GroupModel.LinearFunctional.AffineForm.eval Distrib.toAdd CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toMul GroupModel.LinearFunctional.AffineForm.lin MulZeroClass.toZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4030-c536f07adcc5-bc7441a44045.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:26:01.002Z",
+      "updatedAt": "2026-12-27T07:26:06.804Z",
       "commentId": 8102047876,
       "githubAuthorId": 280342180,
       "prCreatedAt": "2026-12-26T20:02:15Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T07:26:06.804Z"
     },
     {
       "id": "pr-4027-8de8d6f62bd7-80b8a25841f9",
