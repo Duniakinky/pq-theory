@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "T1 VCVio fork collision exact frontier: located fork repeats its first answer with exactly the answer mass",
       "targets": "OracleSpec.AnswerMeasure PFunctor.FreeM.Path OracleSpec.toPFunctor PFunctor.FreeM.Cursor.Located PFunctor.FreeM OracleComp.instEvalDistSemantics PFunctor.FreeM.instMonad PFunctor.FreeM.Cursor.ForkView PFunctor.B",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4018-b2a42620c0e1-9a5254c62e47.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T06:12:10.467Z",
+      "updatedAt": "2026-12-27T06:12:15.400Z",
       "commentId": 8100931374,
       "githubAuthorId": 283519378,
       "prCreatedAt": "2026-12-26T19:03:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T06:12:15.400Z"
     },
     {
       "id": "pr-4020-ac292dae94b1-020e1407aa3b",
