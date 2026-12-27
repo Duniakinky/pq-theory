@@ -14,17 +14,20 @@
       "verification": "verified",
       "title": "Summit T1: coherent oracle index-mass preservation exact frontier - index projector commutes, no cross-index leakage (formal)",
       "targets": "Quantum.QReg Quantum.EmulatedOracle Quantum.QReg.carrier Quantum.EmulatedOracle.cohIn Quantum.EmulatedOracle.S Quantum.EmulatedOracle.coherent Quantum.QReg.fintype Quantum.EmulatedOracle.indexProj Quantum.EmulatedOracle.U lambda",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3945-365f080b51a3-84030cbec419.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T00:12:27.526Z",
+      "updatedAt": "2026-12-27T00:12:32.575Z",
       "commentId": 8094274390,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-26T13:32:27Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-27T00:12:32.575Z"
     },
     {
       "id": "pr-3944-2941aac8f752-90bef51b1de9",
