@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: stoquastic sign-problem exact frontier - absolute value lowers energy iff sign-frustrated, gauges constant across couplings",
       "targets": "Quantum.QuantumOracleSpec.Port Quantum.qromSpec lambda abs",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4000-8fdf08c0bb62-2546e8f7bd3f.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T04:27:38.803Z",
+      "updatedAt": "2026-12-27T04:27:45.019Z",
       "commentId": 8099067742,
       "githubAuthorId": 279905927,
       "prCreatedAt": "2026-12-26T17:30:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:27:45.019Z"
     },
     {
       "id": "pr-3999-f41f8ab8e673-ea296db61afb",
