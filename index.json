@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: exact optimum of duplex in-tree moment iteration, all admissible u0 classified (formal)",
       "targets": "DivInvMonoid.toDiv lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3984-7f3c422254ea-b52176a677ca.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T03:16:31.921Z",
+      "updatedAt": "2026-12-27T03:16:38.264Z",
       "commentId": 8097329360,
       "githubAuthorId": 246672500,
       "prCreatedAt": "2026-12-26T16:02:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:16:38.264Z"
     },
     {
       "id": "pr-3983-ce37bcacf2d7-b5ab86344909",
