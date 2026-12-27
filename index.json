@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: WHIR block out-of-domain sample collision count is the exact power of the single count (formal)",
       "targets": "Whir.OutOfDomainSample NPow.toPow Monoid.toNPow Whir.AgreeOnWeights Whir.OutOfDomainSample.weights Whir.OutOfDomainSample.block Whir.instDecidableAgreeOnWeightsOfDecidableEqOfFintype Pi.instFintype Field lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4039-0c03248293e4-75b7bf48338b.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T08:07:41.827Z",
+      "updatedAt": "2026-12-27T08:07:46.901Z",
       "commentId": 8103831838,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-26T21:33:56Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T08:07:46.901Z"
     },
     {
       "id": "pr-4036-7e6770cde868-c47d37af09cf",
