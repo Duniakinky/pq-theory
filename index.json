@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: bad-query guessing loss exact frontier - guess <= exists <= q*guess, gap <= (q-1)*guess, factor q optimal",
       "targets": "MonadAttach.support PFunctor.FreeM.instMonadAttach OracleSpec.toPFunctor ENNReal.instLE PFunctor.FreeM OracleComp.instEvalDistSemantics OracleSpec.UniformAnswerMeasure.toAnswerMeasure OracleSpec.UniformAnswerMeasure.unifSpec",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3994-0cb0571414c0-109626e03ecf.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036199466",
-      "updatedAt": "2026-12-27T04:06:32.261Z",
+      "updatedAt": "2026-12-27T04:06:38.335Z",
       "commentId": 8098550723,
       "githubAuthorId": 282213139,
       "prCreatedAt": "2026-12-26T17:04:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T04:06:38.335Z"
     },
     {
       "id": "pr-3859-1395deec8b10-1f80c3152147",
