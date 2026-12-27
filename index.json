@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: RS(q,3) binary-quadratic polar-discriminant exact frontier - radical trivial iff discriminant nonzero, singular case explicit radical",
       "targets": "Distrib.toAdd CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield Distrib.toMul AddMonoidWithOne.toNatCast AddGroupWithOne.toAddMonoidWithOne Ring.toAddGroupWithOne DivisionRing.toRing Field.toDivisionRing MulZeroClass.toZero",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3972-f975eb949042-ace19183f187.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T02:49:21.881Z",
+      "updatedAt": "2026-12-27T02:49:27.608Z",
       "commentId": 8096896647,
       "githubAuthorId": 280403791,
       "prCreatedAt": "2026-12-26T15:43:03Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T02:49:27.608Z"
     },
     {
       "id": "pr-3965-ee1fff525b1d-1f4976af1647",
