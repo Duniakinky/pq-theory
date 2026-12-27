@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: ArkLib Guruswami-Sudan isWitnessC exact iff: witness checker is complete (formal)",
       "targets": "Function.Embedding GuruswamiSudan.isWitnessC MulZeroClass.toZero CommSemiring.toSemiring Semifield.toCommSemiring Field.toSemifield GuruswamiSudan.hasseDerivEvalAt DFunLike.coe Function.instFunLikeEmbedding Field lambda",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4032-66e7aed95cd7-37a1ff531f4e.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T07:35:21.436Z",
+      "updatedAt": "2026-12-27T07:35:26.368Z",
       "commentId": 8102584745,
       "githubAuthorId": 280228025,
       "prCreatedAt": "2026-12-26T20:28:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T07:35:26.368Z"
     },
     {
       "id": "pr-4034-45e1b39c80cf-331d2c76b296",
