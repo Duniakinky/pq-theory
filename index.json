@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T1: ParallelPreimage average frontier - least target at most M/|Y|, greatest at least, zero-query all equal (formal)",
       "targets": "Quantum.LocalSig Quantum.QReg Quantum.LocalSig.Interp Quantum.QuantumComp Quantum.qromBatchSpec Quantum.SubState Quantum.QReg.carrier Quantum.QReg.fintype ENNReal.instLE Quantum.preimageSearchAdvantage DivInvMonoid.toDiv",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-4022-28050eccb581-ea42281b97db.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52062151918",
-      "updatedAt": "2026-12-27T06:35:51.153Z",
+      "updatedAt": "2026-12-27T06:35:56.802Z",
       "commentId": 8101490390,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-26T19:32:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T06:35:56.802Z"
     },
     {
       "id": "pr-4023-5d759e12c6ce-a5428953cfdd",
