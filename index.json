@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "ArkLib cappedBidegreeMixedVolume exact frontier: unconditional decomposition, saturated iff, zero and fibre laws (formal)",
       "targets": "MvPolynomial.cappedBidegreeMixedVolume MvPolynomial.cappedDegreeMixedVolume",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3974-877877a535e3-c415cc6421fb.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52036190291",
-      "updatedAt": "2026-12-27T03:07:42.695Z",
+      "updatedAt": "2026-12-27T03:07:47.835Z",
       "commentId": 8097017618,
       "githubAuthorId": 280397898,
       "prCreatedAt": "2026-12-26T15:48:41Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T03:07:47.835Z"
     },
     {
       "id": "pr-3984-7f3c422254ea-b52176a677ca",
