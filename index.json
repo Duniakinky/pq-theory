@@ -14,17 +14,19 @@
       "verification": "verified",
       "title": "Summit T5: exact strict-increase threshold of pinned ArkLib integerPersistentCount - field size must exceed pair count C(n,2)",
       "targets": "ReedSolomon.integerPersistentCount Code.pairwiseJohnsonListBound",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3936-782cb0b52eaa-63f7d632e9de.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T01:56:27.867Z",
+      "updatedAt": "2026-12-27T01:56:34.348Z",
       "commentId": 8093273680,
       "githubAuthorId": 280343310,
       "prCreatedAt": "2026-12-26T12:43:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-27T01:56:34.348Z"
     },
     {
       "id": "pr-3935-a0433977a6a3-57f868fa4666",
