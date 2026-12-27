@@ -21,13 +21,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-3934-c1f6757b3c16-33cc203ca8d9",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-2830-7311574ed443-c232f1f68b9e",
+            "points": "62",
+            "reason_excerpt": "The credited excerpt supplies simultaneous seedwise transfer over F4 for every coefficient vector in F4², arbitrary module codes, radii and nonempty finite row types. The downstream proof uses precisely this stronger clause as the hypothesis of its two-coefficient reduction, obtaining the F4 conclusion for every number of coefficients. This is substantive mathematical reuse, not a citation, import or routine infrastructure dependency; replacing it requires another proof of the field-specific transfer statement. Band2 is warranted, but not band3: the general reduction and binary case are indepe",
+            "reason_hash": "c1be5fa06e94f2d2bb2a53b06879cd4c0fe54ebb544eb13a650d82d2bca0e561"
+          }
+        ],
+        "reason": "Allocate two bands, totaling 62 points, from the existing 95-point reserve. The evidence supports a distinct prerequisite extended by a new reduction, rather than circular attribution, duplicated credit or artificial splitting. The demonstrated use does not justify the unusually strong impact required for band3. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-2830-7311574ed443-c232f1f68b9e"
       ],
       "report": "reports/pr-3934-c1f6757b3c16-33cc203ca8d9.json",
       "run": "https://github.com/MuncleUscles/pq-theory/actions/runs/52025469773",
-      "updatedAt": "2026-12-27T02:00:53.205Z",
+      "updatedAt": "2026-12-27T02:00:58.874Z",
       "commentId": 8093313147,
       "githubAuthorId": 81772833,
       "prCreatedAt": "2026-12-26T12:40:15Z",
